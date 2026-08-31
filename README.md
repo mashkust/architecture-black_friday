@@ -1,18 +1,12 @@
 # pymongo-api
 
+## [Схема](./task6/mongo.png)
+
 ## Как запустить
 
-Запускаем mongodb и приложение
+1.[sharding-repl-cache](./sharding-repl-cache/README.md)
 
-```shell
-docker compose up -d
-```
-
-Заполняем mongodb данными
-
-```shell
-./scripts/mongo-init.sh
-```
+2.Запустить приложение.
 
 ## Как проверить
 
